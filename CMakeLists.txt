@@ -28,6 +28,7 @@ add_executable(iam-service
     "profile/infrastructure/ProfileJsonMapper.cpp"
     "profile/infrastructure/SupabaseProfileRepository.cpp"
     "profile/interfaces/ProfileController.cpp"
+    "profile/interfaces/BodyPhotoController.cpp"
     "shared/interfaces/ApiDocumentation.cpp"
 )
 

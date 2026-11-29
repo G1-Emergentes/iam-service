@@ -228,4 +228,15 @@ python tests/openapi_contract.py
 
 La interfaz se abrió en un navegador real y se ejecutó GET /health desde Swagger
 con respuesta 200. OpenAPI pasó la validación formal y la prueba de correspondencia
-con las rutas declaradas en los controladores.
+con las rutas declaradas en los controladores.
+
+## Foto corporal para previsualizar outfits
+
+No necesita el avatar worker ni cambios de base: usa el bucket privado `mirage-avatar-photos`
+(carpeta `{user_id}/body/`, protegida por las políticas de dueño y sesión activa). Solo JPEG, 8 MB.
+
+| Ruta | Qué hace |
+|---|---|
+| `GET /api/v1/body-photo` | `{url}` temporal de mi foto, o 404 `body_photo_not_found` |
+| `POST /api/v1/body-photo/upload` | `{url}` donde subir el JPEG con PUT |
+| `DELETE /api/v1/body-photo` | Borra mi foto |
