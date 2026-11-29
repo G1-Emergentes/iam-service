@@ -24,6 +24,10 @@ std::string environment(const char *name)
 }
 
 } // namespace
+std::string SupabaseClient::baseUrl()
+{
+    return environment("SUPABASE_URL");
+}
 void SupabaseClient::request(HttpMethod method, const std::string &path, const Json::Value &body,
                              const std::string &bearer, Completion done)
 {
