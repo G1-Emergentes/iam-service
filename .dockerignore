@@ -1,0 +1,14 @@
+**
+!CMakeLists.txt
+!*.cpp
+!*.h
+!auth/
+!auth/**
+!profile/
+!profile/**
+!shared/
+!shared/**
+!docs/
+!docs/**
+!tests/
+!tests/**

@@ -1,7 +1,9 @@
 ﻿cmake_minimum_required (VERSION 3.10)
 
 # 1. Decirle a CMake dónde está vcpkg en tu máquina (debe ir antes de project)
-set(CMAKE_TOOLCHAIN_FILE "C:/dev/vcpkg/scripts/buildsystems/vcpkg.cmake" CACHE STRING "")
+if(CMAKE_HOST_WIN32 AND EXISTS "C:/dev/vcpkg/scripts/buildsystems/vcpkg.cmake")
+    set(CMAKE_TOOLCHAIN_FILE "C:/dev/vcpkg/scripts/buildsystems/vcpkg.cmake" CACHE STRING "")
+endif()
 
 project ("iam-service")
 
